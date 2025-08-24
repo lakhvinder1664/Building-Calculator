@@ -1,0 +1,60 @@
+body{
+    
+    background: linear-gradient(51deg, #2d1c85, transparent);
+    height: 100vh;              /* full screen height */
+    display: flex;              /* flex on body */
+    justify-content: center;    /* center horizontally */
+    align-items: center;        /* center vertically */
+    margin: 0;
+
+}
+
+.calculator{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.cal-body{
+    border: 4px solid #a7a7ff;
+    padding: 20px 40px;
+    width: 60%;
+    background: linear-gradient(124deg, #bd59b4, #2f74afa3);
+}
+
+.cal-input input{   width: 100%;                  
+    padding: 20px;                
+    font-size: 2rem;              
+    font-weight: bold;
+    text-align: right;            
+    border: none;                
+    outline: none;
+    border-radius: 8px;
+    margin-bottom: 15px;          
+    background-color: #f0f8ff2e;  
+    color: white;                 
+    box-sizing: border-box;
+}
+
+.cal-all-btn {
+    
+    margin: 10px 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.cal-btn{  
+    cursor: pointer;  
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    align-items: center;
+    padding: 18px;
+    text-align: center;
+    background: linear-gradient(45deg, #000000, #42139d66);
+}
+
+.cal-btn:hover{
+
+}
